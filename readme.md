@@ -23,9 +23,9 @@ Reference-based line art animation colorization requires accurate color propagat
 
 ## Results
 
-<p align="center">
-  <sub>Click an animation to view it at full size.</sub>
-</p>
+Both training and inference use a resolution of $256 \times 256$. Given the first frame as a colored reference, AnimeMamba colorizes the subsequent 15 line art frames.
+
+The examples below are taken from *BanG Dream! It's MyGO!!!!!*, *Chainsmoker Cat*, and *Jaadugar: A Witch in Mongolia*. None of these anime series are included in the training set.
 
 <table>
   <thead>
