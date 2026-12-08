@@ -7,11 +7,6 @@
   HuiGuang Huang, Dong-Yi Wu, Yu Cao, Tong-Yee Lee
 </p>
 
-<p align="center">
-  <strong>Feed-forward</strong> &nbsp;&middot;&nbsp;
-  <strong>Trained from scratch</strong> &nbsp;&middot;&nbsp;
-  <strong>Line-adaptive state-space modeling</strong>
-</p>
 
 <p align="center">
   <a href="#abstract">Abstract</a> &nbsp;&middot;&nbsp;
