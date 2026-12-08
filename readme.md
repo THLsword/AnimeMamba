@@ -18,7 +18,11 @@
 
 ## Abstract
 
+<div align="justify">
+
 Reference-based line art animation colorization requires accurate color propagation while preserving drawing structure and maintaining temporal consistency. Recent approaches based on large pretrained generative models produce compelling results, but often require costly iterative inference and can alter structural details. We present AnimeMamba, a feed-forward framework trained from scratch that processes fixed-length sequences consisting of one colored reference frame followed by 15 line art frames, predicting colors for the latter. To account for the sparse and uneven distribution of structural information in line drawings, we introduce a Line-Adaptive State-Space Block (LA-SSB). Its Line-Adaptive Tokenization (LAT) redistributes a fixed token budget through splitting and merging, allocating finer representations to structurally detailed regions without increasing sequence length. Mamba-based selective state-space modeling captures long-range spatial and temporal dependencies with complexity linear in sequence length. For color transfer, decoupled cross-attention establishes correspondences using sketch features and retrieves the associated color features from the reference frame and previously decoded frames. On the evaluated benchmark, AnimeMamba achieves the highest PSNR and SSIM and the lowest sketch alignment error among the compared methods, with a similar LPIPS score to LVCD. The model contains 161.6M parameters and achieves an inference throughput of 88 FPS when colorizing 15-frame clips at $256 \times 256$ on a single NVIDIA RTX 4090 GPU.
+
+</div>
 
 ## Results
 
