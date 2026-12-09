@@ -42,8 +42,15 @@ The examples below are taken from *BanG Dream! It's MyGO!!!!!*, *Chainsmoker Cat
   <tbody>
     <tr>
       <td colspan="4" align="center">
-        <a href="assets/anime_dir27/gif_quick.gif">
-          <img src="assets/anime_dir27/gif_quick.gif" width="100%" alt="AnimeMamba colorization comparison (anime_dir27): reference, line art, ground truth, and output, from left to right.">
+        <a href="assets/anime_dir32/gif_quick.gif">
+          <img src="assets/anime_dir32/gif_quick.gif" width="100%" alt="AnimeMamba colorization comparison (anime_dir32): reference, line art, ground truth, and output, from left to right.">
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="4" align="center">
+        <a href="assets/anime_dir116/gif_quick.gif">
+          <img src="assets/anime_dir116/gif_quick.gif" width="100%" alt="AnimeMamba colorization comparison (anime_dir116): reference, line art, ground truth, and output, from left to right.">
         </a>
       </td>
     </tr>
