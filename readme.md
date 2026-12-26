@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  HuiGuang Huang, Dong-Yi Wu, Yu Cao, Tong-Yee Lee
+  HuiGuang Huang, Dong-Yi Wu, Sheng-Yi Yao, JiaWei Ng, Yu Cao, Tong-Yee Lee
 </p>
 
 
